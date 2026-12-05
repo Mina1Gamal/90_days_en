@@ -1,0 +1,8 @@
+{
+  "name": "english-90-days-academy",
+  "private": true,
+  "version": "2.0.0",
+  "description": "No-build static site (HTML/CSS/JS). package.json is used only for the optional /api serverless functions on Vercel.",
+  "dependencies": { "firebase-admin": "^12.7.0" },
+  "scripts": { "check:content": "node scripts/check-content.mjs", "gen:days": "node scripts/gen-days-index.mjs", "start": "npx serve ." }
+}
